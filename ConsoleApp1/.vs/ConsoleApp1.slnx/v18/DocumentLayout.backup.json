@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\controller\\employeecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\controller\\employeecontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\service\\employeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\service\\employeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\yusifama\\desktop\\employetask\\consoleapp1\\consoleapp1\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{847A319E-6990-48AA-A440-8DE8B42C9AF8}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ConsoleApp1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:06:04.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeControler.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Controller\\EmployeeControler.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Controller\\EmployeeControler.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Controller\\EmployeeControler.cs",
+              "RelativeToolTip": "ConsoleApp1\\Controller\\EmployeeControler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowEgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:05:31.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeService.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Service\\EmployeService.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Service\\EmployeService.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Service\\EmployeService.cs",
+              "RelativeToolTip": "ConsoleApp1\\Service\\EmployeService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:52:40.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "ConsoleApp1\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:45:05.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Models\\Employee.cs",
+              "RelativeToolTip": "ConsoleApp1\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:44:35.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\yusifama\\Desktop\\EmployeTask\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:40:54.452Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
